@@ -1,0 +1,9 @@
+_target_: rfd3.metrics.losses.InterfaceAwareLoss
+weight: 0.35
+hotspot_contact_weight: 1.0
+anchor_contact_weight: 0.75
+target_contact_weight: 0.25
+hotspot_contact_cutoff: 1.75
+anchor_contact_cutoff: 1.0
+target_contact_cutoff: 1.0
+use_ground_truth_target_coords: true

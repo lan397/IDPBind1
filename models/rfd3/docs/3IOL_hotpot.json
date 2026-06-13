@@ -1,0 +1,8 @@
+{
+    "3IOL_hotpot": {
+        "dialect": 2,
+        "input": "input_idp/3IOL.pdb",
+        "contig": "B10-35/0 70-100",
+        "select_hotspots": ["B28", "B29"]
+    }
+}

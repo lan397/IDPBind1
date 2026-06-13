@@ -1,0 +1,7 @@
+{
+    "amylin": {
+        "dialect": 2,
+        "input": "input_idp/2KB8.pdb",
+        "contig": "70-100,/0,A1-37"
+    }
+}

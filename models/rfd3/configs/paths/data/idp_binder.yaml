@@ -1,0 +1,9 @@
+pdb_data_dir: ${oc.env:PROJECT_ROOT}/dataset_full/Combined_PDBs
+pdb_parquet_dir: ${oc.env:PROJECT_ROOT}/dataset_full
+monomer_distillation_data_dir: ${oc.env:PROJECT_ROOT}/dataset_full/monomer_distillation
+monomer_distillation_parquet_dir: ${oc.env:PROJECT_ROOT}/dataset_full/monomer_distillation
+failed_examples_dir: null
+design_benchmark_data_dir: ${oc.env:PROJECT_ROOT}/dataset/design_benchmarks
+design_model_weight_dir: ${oc.env:PROJECT_ROOT}/dataset/design_models
+residue_cache_dir: ${oc.env:PROJECT_ROOT}/dataset/residue_cache
+cif_cache_dir: ${oc.env:PROJECT_ROOT}/dataset/cif_cache
